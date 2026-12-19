@@ -1,0 +1,111 @@
+Learning-based Solver
+=====================
+
+.. currentmodule:: virne.solver.learning
+
+.. autosummary::
+
+    GaeClusteringSolver
+    HopfieldNetworkSolver
+    MctsSolver
+    PgMlpSolver
+    PgCnnSolver
+    PgCnn2Solver
+
+
+Unsupervised Learning-based Solver
+----------------------------------
+
+
+GaeClusteringSolver
+~~~~~~~~~~~~~~~~~~~
+
+.. card::
+    :class-header: sd-bg-success sd-text-white
+    :class-card: sd-outline-success  sd-rounded-1
+
+    Documentation
+    ^^^
+
+    .. autoclass:: GaeClusteringSolver
+        :members:
+        :private-members:
+
+
+HopfieldNetworkSolver
+~~~~~~~~~~~~~~~~~~~~~
+
+.. card::
+    :class-header: sd-bg-success sd-text-white
+    :class-card: sd-outline-success  sd-rounded-1
+
+    Documentation
+    ^^^
+
+    .. autoclass:: HopfieldNetworkSolver
+        :members:
+        :private-members:
+
+
+Reinforcement Learning-based Solver
+-----------------------------------
+
+
+MctsSolver
+~~~~~~~~~~
+
+.. card::
+    :class-header: sd-bg-success sd-text-white
+    :class-card: sd-outline-success  sd-rounded-1
+
+    Documentation
+    ^^^
+
+    .. autoclass:: MctsSolver
+        :members:
+        :private-members:
+
+
+PgMlpSolver
+~~~~~~~~~~~
+
+.. card::
+    :class-header: sd-bg-success sd-text-white
+    :class-card: sd-outline-success  sd-rounded-1
+
+    Documentation
+    ^^^
+
+    .. autoclass:: PgMlpSolver
+        :members:
+        :private-members:
+
+
+PgCnnSolver
+~~~~~~~~~~~
+
+.. card::
+    :class-header: sd-bg-success sd-text-white
+    :class-card: sd-outline-success  sd-rounded-1
+
+    Documentation
+    ^^^
+
+    .. autoclass:: PgCnnSolver
+        :members:
+        :private-members:
+
+
+PgCnn2Solver
+~~~~~~~~~~~~
+
+.. card::
+    :class-header: sd-bg-success sd-text-white
+    :class-card: sd-outline-success  sd-rounded-1
+
+    Documentation
+    ^^^
+
+    .. autoclass:: PgCnn2Solver
+        :members:
+        :private-members:

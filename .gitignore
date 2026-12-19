@@ -1,0 +1,64 @@
+# .gitignore
+.vscode
+.hydra
+.venv*/
+
+# cache
+*.log
+*.py[cod]
+**/__pycache__/
+**/.DS_Store
+**/.ipynb_checkpoints
+**/*.pytest_cache
+
+# build
+virne.egg-info/
+dist
+build
+
+# save
+outputs
+results/
+paper/
+resources/
+save
+running_log
+old_save
+pretrained
+exp_data
+exp_flag_vne_data
+exp_srl_vne_data
+benchmark
+
+# CARE temporary experiment runs, large weights, third-party clones & raw snapshots
+*_tmp/
+audit_cont/
+prog_b0_b4/
+step1_diag/
+step2_rew/
+step3_het/
+baselines/flag_vne_official/
+baselines/revine/*.pdf
+baselines/revine/revine_fulltext.txt
+datasets/sagin/continuous/
+datasets/sagin/continuous_ext/
+datasets/sagin/continuous_horizon/
+datasets/sagin/snapshots/
+datasets/sagin/*/snapshots/
+datasets/sagin/*.gml
+datasets/sagin/*/*.gml
+datasets/sagin/*metadata.json
+datasets/sagin/*/*metadata.json
+docs/baseline_reproduction.md
+docs/baseline_results_report.md
+docs/experiment_manifest.md
+docs/experiment_progress.md
+docs/revine_reproduction_notes.md
+*.pkl
+*.pt
+*.pth
+
+# docs
+docs/build/
+docs/source/_autosummary/
+docs/source/generated/

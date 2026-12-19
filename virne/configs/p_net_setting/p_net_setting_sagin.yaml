@@ -1,0 +1,41 @@
+# Physical Network Configuration: SAGIN (Ground GEANT + Air HAPS + Space LEO)
+# Uses pre-computed heterogeneous 3-layer resources and SGP4 speed-of-light
+# propagation delays stored in datasets/sagin/sagin_geant_leo.gml.
+
+topology:
+  num_nodes: 114
+  type: customized
+  file_path: '${hydra:runtime.cwd}/datasets/sagin/sagin_geant_leo.gml'
+
+node_attrs_setting:
+  - name: cpu
+    type: resource
+    owner: node
+    dtype: int
+    generative: false
+  - name: max_cpu
+    type: extrema
+    owner: node
+    originator: cpu
+
+link_attrs_setting:
+  - name: bw
+    type: resource
+    owner: link
+    dtype: int
+    generative: false
+  - name: max_bw
+    type: extrema
+    owner: link
+    originator: bw
+  - name: ltc
+    type: latency
+    owner: link
+    dtype: float
+    generative: false
+    max: 100.0
+    min: 0.0
+
+output:
+  save_dir: dataset/p_net
+  file_name: p_net.gml
